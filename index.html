@@ -36,7 +36,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 </style>
 <header class="top"><div class="wrap">
 <a class="logo" href="#home" aria-label="منصة تقييم سلامة المرضى في الرعاية الأولية، الصفحة الرئيسية"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28C7 22 3 17 3 11.5a6.5 6.5 0 0 1 13-2.5 6.5 6.5 0 0 1 13 2.5C29 17 25 22 16 28z" fill="#fff"/><path d="M7 15h5l2-4 3 8 2-5 1 1h5" fill="none" stroke="#0b4f8a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>تقييم سلامة المرضى</a>
-<nav class="toplinks" aria-label="الأقسام"><a href="#home" data-n="home">الرئيسية</a><a href="#guide" data-n="guide">طريقة الاستخدام</a><a href="#standards" data-n="standards">المعايير</a><a href="#assess" data-n="assess">التقييم الذاتي</a><a href="#tools" data-n="tools">أدوات التقييم</a><a href="#about" data-n="about">عن الدليل</a><a href="#quiz" data-n="quiz">اختبر نفسك</a><a href="#saved" data-n="saved">محفوظاتي</a></nav>
+<nav class="toplinks" aria-label="الأقسام"><a href="#home" data-n="home">الرئيسية</a><a href="#guide" data-n="guide">طريقة الاستخدام</a><a href="#standards" data-n="standards">المعايير</a><a href="#assess" data-n="assess">التقييم الذاتي</a><a href="#tools" data-n="tools">أدوات التقييم</a><a href="#about" data-n="about">عن الدليل</a><a href="#governance" data-n="governance">الحوكمة</a><a href="#quiz" data-n="quiz">اختبر نفسك</a><a href="#saved" data-n="saved">محفوظاتي</a></nav>
 </div></header>
 
 <style>
@@ -87,7 +87,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 <h2>المجالات</h2>
 <div id="homeDomains" class="dgrid"></div>
 <h2 style="margin-top:28px">روابط سريعة</h2>
-<div class="quick"><a class="frame" href="#guide"><b>طريقة الاستخدام</b><span>خطوات استخدام المنصة والتعبئة</span></a><a class="frame" href="#assess"><b>التقييم الذاتي</b><span>تقييم كل بند ومعرفة مستوى المنشأة</span></a><a class="frame" href="#tools"><b>أدوات التقييم</b><span>الوثائق، أدلة الملاحظة، المقابلات</span></a><a class="frame" href="#quiz"><b>اختبر نفسك</b><span>12 سؤالًا تُصحَّح فورًا</span></a><a class="frame" href="#glossary"><b>المسرد</b><span>المصطلحات والاختصارات</span></a><a class="frame" href="#backup"><b>النسخة الاحتياطية</b><span>حفظ التعبئة واسترجاعها على أي جهاز</span></a></div>
+<div class="quick"><a class="frame" href="#guide"><b>طريقة الاستخدام</b><span>خطوات استخدام المنصة والتعبئة</span></a><a class="frame" href="#assess"><b>التقييم الذاتي</b><span>تقييم كل بند ومعرفة مستوى المنشأة</span></a><a class="frame" href="#tools"><b>أدوات التقييم</b><span>الوثائق، أدلة الملاحظة، المقابلات</span></a><a class="frame" href="#quiz"><b>اختبر نفسك</b><span>12 سؤالًا تُصحَّح فورًا</span></a><a class="frame" href="#glossary"><b>المسرد</b><span>المصطلحات والاختصارات</span></a><a class="frame" href="#report"><b>تقرير المؤسسة</b><span>تقرير جاهز للإرسال إلى الجهة المشرفة</span></a><a class="frame" href="#governance"><b>الحوكمة والنطاق</b><span>الجهة المشرفة، الصلاحيات، قياس الأثر</span></a><a class="frame" href="#privacy"><b>الخصوصية والأمان</b><span>كيف تُحفظ البيانات وما لا تجمعه المنصة</span></a><a class="frame" href="#backup"><b>النسخة الاحتياطية</b><span>حفظ التعبئة واسترجاعها على أي جهاز</span></a></div>
 </div>
 </section>
 
@@ -183,6 +183,14 @@ table.gantt{border-collapse:separate;border-spacing:0;width:max-content;min-widt
 .lform label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600;color:var(--blue)}
 .lform input{font:inherit;font-size:16px;font-weight:400;min-height:44px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
 .file.lk svg{width:16px;height:16px;flex:none;fill:none;stroke:var(--blue);stroke-width:2}
+.hrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hrow input{font:inherit;font-size:16px;min-height:44px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);flex:1 1 200px}
+table.kv th{width:34%;white-space:normal}
+.steps li{margin:4px 0}.plist{margin:10px 0;padding-inline-start:34px;padding-inline-end:16px}.plist li{margin:6px 0}
+.fine{font-size:14px;color:var(--mute)}
+.rep h3{margin-top:18px}.rep table{margin-top:6px}
+.rephead{display:flex;flex-direction:column;gap:2px;padding:14px 16px;margin-bottom:12px;border-top:6px solid var(--blue)}.rephead b{font-size:22px;color:var(--blue)}.rephead span{color:var(--mute);font-size:14px}
+@media print{header.top,nav.bottom,footer.ft,.noprint{display:none!important}body{padding:0;background:#fff;color:#000}main.wrap{padding:0}.frame{border-color:#9cc0e3}}
 .rate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:8px;max-width:520px}
 .rate button{min-height:44px;padding:0 4px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:14px}
 .rate button.on[data-v=m]{background:var(--dev);border-color:var(--dev);color:#fff}
@@ -233,6 +241,7 @@ footer.ft b{color:var(--blue)}
 <p><b>منصة تقييم سلامة المرضى في الرعاية الأولية</b> — إعداد: شيخة الراسبي، نقطة ارتكاز الجودة، مركز الوافي الصحي.</p>
 <p>المصدر: Patient safety assessment manual for primary care. Cairo: WHO Regional Office for the Eastern Mediterranean; 2022. الترخيص: CC BY-NC-SA 3.0 IGO.</p>
 <p>هذه الترجمة لم تُعدّها منظمة الصحة العالمية، والمنظمة غير مسؤولة عن محتواها أو دقتها. النسخة الإنجليزية الأصلية هي النسخة الملزمة والمعتمدة. يُتاح هذا العمل المترجم بالترخيص نفسه (CC BY-NC-SA 3.0 IGO) للاستخدام غير التجاري.</p>
+<p><a href="#governance">حوكمة المنصة</a> · <a href="#privacy">الخصوصية والأمان</a> · الإصدار 1.1 — ديسمبر 2026</p>
 </div></footer>
 
 <nav class="bottom" aria-label="التنقل السريع">
@@ -562,7 +571,7 @@ const BY=Object.fromEntries(ALL.map(x=>[x.code,x]));
 const KEY='aman-psfpc-v1';
 let S={r:{},b:[],f:'all',d:{}};
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.r)S=Object.assign(S,s)}catch(e){}
-if(!S.d)S.d={};if(!S.l)S.l={};const LF=new Set();const okUrl=u=>/^https:\/\/[^\s<>"']+$/i.test(u||'');
+if(!S.d)S.d={};if(!S.l)S.l={};if(!S.org)S.org={};if(!Array.isArray(S.h))S.h=[];const LF=new Set();const okUrl=u=>/^https:\/\/[^\s<>"']+$/i.test(u||'');
 let DB=null,AS=null,LIVE=false,F={},BUSY={},ERR={};const OPEN=new Set(),Q={};
 const did=c=>c.replace(/\./g,'-');
 const hot=window.claude?.hot;
@@ -650,22 +659,24 @@ function vAssess(){
   return `<h2>التقييم الذاتي</h2>
 <p>يُقيَّم كل بند من صفحات المجالات. البنود الحرجة: متحقق أو غير متحقق. الأساسية والتطويرية: متحقق (1) أو جزئي (0.5) أو غير متحقق (0) أو لا ينطبق (يُستبعد من الحساب). ${LIVE?'تُحفظ التقييمات وعلامات الإنجاز والملفات في حسابك، ولا يراها غيرك ممن يفتح المنصة.':'تُحفظ تعبئتك في هذا الجهاز والمتصفح فقط، ولا يراها غيرك. يُنصح بحفظ <a href="#backup">نسخة احتياطية</a> بانتظام.'}</p>
 ${evStats()}
+${orgHTML()}
 <div class="lvl"><div class="big frame"><span style="color:var(--mute)">مستوى المنشأة الحالي</span><b>${L||'—'}</b><span style="font-weight:700;color:var(--blue)">${LV[L]}</span>${L?'':'<small style="color:var(--mute)">يلزم تحقيق جميع البنود الحرجة الثلاثين أولًا</small>'}</div>
 <div class="rows frame">${row('البنود الحرجة (المطلوب 100%)',r.c1,'var(--crit)',g[1])}${row('البنود الأساسية',r.c2,'var(--core)',g[2])}${row('البنود التطويرية',r.c3,'var(--dev)',g[3])}${pend?`<p style="margin:6px 0 0;color:var(--mute)">بقي ${pend} بندًا بلا تقييم (يُحتسب صفرًا).</p>`:''}</div></div>
 <h3 style="margin-top:22px">حسب المجال</h3>
 <div class="rows frame">${DATA.map(d=>{const s=domScore(d.id);return `<div class="row"><div class="lab"><a href="#dom-${d.id.toLowerCase()}">${d.id}. ${d.name}</a><b>${s.p.toFixed(0)}%</b></div><div class="bar"><i style="width:${s.p}%"></i></div></div>`}).join('')}</div>
 <h3 style="margin-top:22px">البنود الحرجة غير المتحققة (${unmet.length})</h3>
 ${unmet.length?`<div class="frame" style="padding:4px 16px"><ul class="ck">${unmet.map(x=>`<li><a href="#dom-${x.dom.toLowerCase()}"><span class="code">${x.code}</span></a> — ${esc(x.text)} <small style="color:var(--mute)">(${S.r[x.code]?'غير متحقق':'لم يُقيَّم'})</small></li>`).join('')}</ul></div>`:'<p class="note">جميع البنود الحرجة متحققة.</p>'}
+${histHTML()}
 <h3 style="margin-top:22px">مستويات الالتزام</h3>
 <div class="scroll"><table><thead><tr><th>المستوى</th><th>الحرجة</th><th>الأساسية</th><th>التطويرية</th></tr></thead><tbody>
 <tr><td>الأول</td><td>100%</td><td>أي نسبة</td><td>أي نسبة</td></tr><tr><td>الثاني</td><td>100%</td><td>60–89%</td><td>أي نسبة</td></tr><tr><td>الثالث</td><td>100%</td><td>90% فأكثر</td><td>20% فأكثر</td></tr><tr><td>الرابع</td><td>100%</td><td>أكثر من 90%</td><td>80% فأكثر</td></tr></tbody></table></div>
-<div class="cta" style="margin-top:18px"><a class="btn ghost" href="#backup">النسخة الاحتياطية</a><button class="btn" id="copy">نسخ ملخص التقييم</button><button class="btn ghost" id="reset">مسح التقييم</button></div>
+<div class="cta" style="margin-top:18px"><a class="btn" href="#report">تقرير المؤسسة</a><a class="btn ghost" href="#backup">النسخة الاحتياطية</a><button class="btn ghost" id="copy">نسخ ملخص التقييم</button><button class="btn ghost" id="reset">مسح التقييم</button></div>
 <div class="confirm" id="cf"><span>سيُمسح تقييم جميع البنود. متابعة؟</span><button class="btn" id="yes" style="background:var(--crit);border-color:var(--crit)">نعم، امسح</button><button class="btn ghost" id="no">إلغاء</button></div>
 <p id="msg" style="color:var(--dev);font-weight:600"></p>`;
 }
 function summaryText(){
   const r=calc(),L=level(r);
-  const lines=['ملخص التقييم الذاتي — منصة تقييم سلامة المرضى في الرعاية الأولية',`المستوى: ${LV[L]}`,`الحرجة: ${r.c1.toFixed(0)}%`,`الأساسية: ${r.c2.toFixed(0)}%`,`التطويرية: ${r.c3.toFixed(0)}%`,''];
+  const lines=['ملخص التقييم الذاتي — منصة تقييم سلامة المرضى في الرعاية الأولية',...(S.org.name?[`المؤسسة: ${S.org.name}`]:[]),`التاريخ: ${dmy2(today())}`,`المستوى: ${LV[L]}`,`الحرجة: ${r.c1.toFixed(0)}%`,`الأساسية: ${r.c2.toFixed(0)}%`,`التطويرية: ${r.c3.toFixed(0)}%`,''];
   DATA.forEach(d=>lines.push(`${d.id}. ${d.name}: ${domScore(d.id).p.toFixed(0)}%`));
   const un=ALL.filter(x=>x.t===1&&S.r[x.code]!=='m');
   if(un.length){lines.push('','البنود الحرجة غير المتحققة:');un.forEach(x=>lines.push(`- ${x.code} ${x.text}`))}
@@ -673,7 +684,7 @@ function summaryText(){
 }
 let DL=null,RS=false;
 const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
-const pack=()=>({app:'psp',v:1,at:today(),r:S.r,d:S.d,b:S.b,l:S.l});
+const pack=()=>({app:'psp',v:1,at:today(),r:S.r,d:S.d,b:S.b,l:S.l,org:S.org,h:S.h});
 function backupCode(){return 'PSP1:'+btoa(unescape(encodeURIComponent(JSON.stringify(pack()))))}
 function parseBackup(txt){
   txt=String(txt||'').trim();let o;
@@ -684,7 +695,9 @@ function parseBackup(txt){
   Object.entries(o.r||{}).forEach(([c,v])=>{if(BY[c]&&['m','p','n','na'].includes(v))r[c]=v});
   Object.entries(o.d||{}).forEach(([c,l])=>{if(BY[c]&&Array.isArray(l)){const k=keys(BY[c]);const ok=l.filter(x=>k.includes(x));if(ok.length)d[c]=ok}});
   (o.b||[]).forEach(c=>{if(BY[c]&&!b.includes(c))b.push(c)});
-  return{r,d,b,l,at:o.at||''};
+  const org={};ORGF.forEach(([k])=>{if(o.org&&typeof o.org[k]==='string')org[k]=o.org[k].slice(0,150)});
+  const h=Array.isArray(o.h)?o.h.filter(x=>x&&typeof x==='object').slice(0,100).map(x=>({at:String(x.at||'').slice(0,10),label:String(x.label||'').slice(0,80),L:+x.L||0,c1:+x.c1||0,c2:+x.c2||0,c3:+x.c3||0,ev:+x.ev||0,evt:+x.evt||0,dom:x.dom&&typeof x.dom==='object'?x.dom:{},uc:+x.uc||0})):[];
+  return{r,d,b,l,org,h,at:o.at||''};
 }
 let PEND=null;
 function vBackup(){
@@ -712,7 +725,9 @@ const HOW=[
 ['تقييم كل بند','تحت كل بند أزرار التقييم: <b>متحقق</b> (التزام 80% فأكثر)، <b>متحقق جزئيًا</b> (31–79%)، <b>غير متحقق</b> (أقل من 30%)، <b>لا ينطبق</b> إذا لم يكن البند من خدمات المنشأة. البنود الحرجة لها خياران فقط: متحقق أو غير متحقق. والضغط على الزر نفسه مرة أخرى يلغي التقييم.','#dom-a','البدء بالمجال A'],
 ['وضع علامة الإنجاز على الأدلة','تُفتح «أمثلة على أدلة الالتزام» تحت البند، وبالضغط على المربع بجانب الدليل المُنجز تظهر علامة ✔. تحت كل سياسة متطلبان إضافيان: <b>تعريف الموظفين بالسياسة</b> و<b>تقرير التدقيق والالتزام</b>. العدّاد بجانب العنوان يبيّن ما أُنجز، وعند اكتمال أدلة البند تظهر «الأدلة مكتملة ✔».','',''],
 ['إرفاق ملفات الأدلة','لكل بند زر «إضافة رابط ملف»: يُرفع ملف الدليل (سياسة، تقرير، صورة، محضر) إلى Google Drive أو OneDrive، ثم يُنسخ رابط المشاركة ويُلصق مع اسم الملف ويُضغط «حفظ الرابط». يظهر الرابط تحت البند ويُفتح بالضغط عليه، ويُحفظ ضمن النسخة الاحتياطية. ويجب التأكد من أن إعداد المشاركة في Drive يسمح للمعنيين بفتح الملف.','',''],
+['إدخال بيانات المؤسسة','في أعلى صفحة «التقييم» تُكتب بيانات المؤسسة: اسمها والمحافظة واسم معبّئ التقييم وصفته. تظهر هذه البيانات في تقرير المؤسسة.','#assess','بيانات المؤسسة'],
 ['متابعة النتيجة في التقييم الذاتي','صفحة «التقييم» تحسب مستوى المنشأة (من الأول إلى الرابع) حسب قواعد الدليل، وتعرض نسبة كل نوع وكل مجال، وقائمة البنود الحرجة غير المتحققة، وعدد المتطلبات المنجزة. زر «نسخ ملخص التقييم» ينسخ النتيجة نصًا جاهزًا لتقرير أو رسالة.','#assess','التقييم الذاتي'],
+['سجل التقييمات وتقرير المؤسسة','في صفحة «التقييم» يُحفظ التقييم في السجل بتاريخه، أولًا «خط الأساس» ثم كل متابعة، فيظهر مقدار التحسن. وزر «تقرير المؤسسة» يعرض تقريرًا جاهزًا يُنسخ أو يُنزَّل أو يُطبع ويُرسل إلى الجهة المشرفة كل ربع سنة.','#report','تقرير المؤسسة'],
 ['حفظ البنود المهمة','بالضغط على النجمة ☆ بجانب أي بند يُحفظ في «محفوظاتي» للرجوع إليه لاحقًا.','#saved','محفوظاتي'],
 ['استخدام أدوات التقييم','في «الأدوات»: نبذة المنشأة، والوثائق المطلوبة مع رموز البنود المرتبطة (الضغط على الرمز ينقل إلى البند)، وأدلة الملاحظة الميدانية، وأسئلة المقابلات، وجدول الزيارة، ونموذج التقرير.','#tools','الأدوات'],
 ['حفظ نسخة احتياطية','تعبئتك محفوظة على هذا الجهاز والمتصفح فقط. من صفحة «النسخة الاحتياطية» يُضغط «نسخ رمز النسخة» ويُلصق الرمز في الملاحظات أو يُرسل في رسالة. ولاسترجاع التعبئة على جهاز آخر يُلصق الرمز ويُضغط «استرجاع من الرمز».','#backup','النسخة الاحتياطية'],
@@ -727,6 +742,86 @@ function vHow(){return `<h2>طريقة استخدام المنصة</h2>
 <li>مسح بيانات المتصفح أو التصفح الخفي يمحو التعبئة، ويمكن استرجاعها من النسخة الاحتياطية.</li>
 <li>يُفضَّل البدء بالبنود الحرجة الثلاثين، فتحقيقها كلها شرط للوصول إلى أي مستوى.</li>
 </ul></section>`}
+const VER='1.1',VDATE='24 ديسمبر 2026';
+const SA=!window.claude;
+const ORGF=[['name','اسم المؤسسة الصحية','مثال: مركز ... الصحي'],['area','المحافظة / الولاية',''],['by','اسم معبّئ التقييم',''],['role','الصفة','مثال: نقطة ارتكاز الجودة']];
+const dmy2=s=>s?s.split('-').reverse().join('/'):'';
+function snap(){const r=calc();const ev=ALL.reduce((s,x)=>s+nDone(x),0),evt=ALL.reduce((s,x)=>s+keys(x).length,0);return{L:level(r),c1:Math.round(r.c1),c2:Math.round(r.c2),c3:Math.round(r.c3),ev,evt,dom:Object.fromEntries(DATA.map(d=>[d.id,Math.round(domScore(d.id).p)])),uc:ALL.filter(x=>x.t===1&&S.r[x.code]!=='m').length}}
+function orgHTML(){return `<section class="std frame" id="org"><header><b>بيانات المؤسسة</b> <small style="color:var(--mute)">تظهر في تقرير المؤسسة</small></header><div class="pgrid">${ORGF.map(([k,l,p])=>`<label>${l}<input id="org-${k}" data-org="${k}" value="${esc(S.org[k]||'')}" placeholder="${p}"></label>`).join('')}</div></section>`}
+function histHTML(){
+  const h=S.h,b=h[0];
+  const d=(v,k)=>b&&h.length>1?(v-b[k]>0?` <small class="done">▲${v-b[k]}</small>`:v-b[k]<0?` <small style="color:var(--crit)">▼${b[k]-v}</small>`:''):'';
+  return `<section class="std frame" id="hist"><header><b>سجل التقييمات وقياس الأثر</b></header><div style="padding:12px 16px">
+<p style="margin-top:0">احفظ نتيجة التقييم الحالية بتاريخ اليوم، مثل «خط الأساس» ثم «متابعة بعد 3 أشهر»، لقياس التحسن عبر الزمن. الفروق تُحسب مقارنة بأول تقييم محفوظ.</p>
+<div class="hrow"><label for="hlab" style="font-weight:600;color:var(--blue)">وصف التقييم</label><input id="hlab" placeholder="مثال: خط الأساس" value="${h.length?'':'خط الأساس'}"><button class="btn" id="hsave">حفظ التقييم في السجل</button></div>
+${h.length?`<div class="scroll" style="margin-top:12px"><table><thead><tr><th>التاريخ</th><th>الوصف</th><th>المستوى</th><th>الحرجة</th><th>الأساسية</th><th>التطويرية</th><th>المتطلبات المنجزة</th><th></th></tr></thead><tbody>${h.map((x,i)=>`<tr><td>${dmy2(x.at)}</td><td>${esc(x.label||'')}</td><td>${x.L||'—'}</td><td>${x.c1}%${d(x.c1,'c1')}</td><td>${x.c2}%${d(x.c2,'c2')}</td><td>${x.c3}%${d(x.c3,'c3')}</td><td>${x.ev}/${x.evt}${d(x.ev,'ev')}</td><td><button class="pdel" data-hdel="${i}" aria-label="حذف هذا التقييم من السجل">حذف</button></td></tr>`).join('')}</tbody></table></div>`:'<p class="empty" style="padding:12px">لا توجد تقييمات محفوظة بعد.</p>'}
+</div></section>`}
+function reportData(){const r=calc(),L=level(r),s=snap();return{r,L,s,un:ALL.filter(x=>x.t===1&&S.r[x.code]!=='m')}}
+function vReport(){
+  const {L,s,un}=reportData(),o=S.org,h=S.h;
+  return `<div class="rep"><div class="rephead frame"><b>تقرير المؤسسة</b><span>${N_}</span><span>تاريخ التقرير: ${dmy2(today())}</span></div>
+<table class="kv"><tbody>${ORGF.map(([k,l])=>`<tr><th>${l}</th><td>${esc(o[k]||'—')}</td></tr>`).join('')}</tbody></table>
+<h3>النتيجة الحالية</h3>
+<div class="scroll"><table><thead><tr><th>المستوى</th><th>البنود الحرجة</th><th>الأساسية</th><th>التطويرية</th><th>المتطلبات المنجزة</th></tr></thead><tbody><tr><td>${LV[L]}</td><td>${s.c1}%</td><td>${s.c2}%</td><td>${s.c3}%</td><td>${s.ev} من ${s.evt}</td></tr></tbody></table></div>
+<h3>النتيجة حسب المجال</h3>
+<div class="scroll"><table><thead><tr><th>المجال</th><th>النسبة</th></tr></thead><tbody>${DATA.map(d=>`<tr><td>${d.id}. ${d.name}</td><td>${s.dom[d.id]}%</td></tr>`).join('')}</tbody></table></div>
+<h3>البنود الحرجة غير المتحققة (${un.length})</h3>
+${un.length?`<div class="scroll"><table><tbody>${un.map(x=>`<tr><td class="code">${x.code}</td><td>${esc(x.text)}</td><td>${S.r[x.code]?'غير متحقق':'لم يُقيَّم'}</td></tr>`).join('')}</tbody></table></div>`:'<p>جميع البنود الحرجة متحققة.</p>'}
+${h.length?`<h3>سجل التقييمات</h3><div class="scroll"><table><thead><tr><th>التاريخ</th><th>الوصف</th><th>المستوى</th><th>الحرجة</th><th>الأساسية</th><th>التطويرية</th></tr></thead><tbody>${h.map(x=>`<tr><td>${dmy2(x.at)}</td><td>${esc(x.label||'')}</td><td>${x.L||'—'}</td><td>${x.c1}%</td><td>${x.c2}%</td><td>${x.c3}%</td></tr>`).join('')}</tbody></table></div>`:''}
+<p class="fine">التقييم ذاتي وفق دليل منظمة الصحة العالمية لتقييم سلامة المرضى في الرعاية الأولية (2022)، ولا يُعدّ اعتمادًا رسميًا.</p></div>
+<div class="cta noprint" style="margin-top:16px"><button class="btn" id="rcopy">نسخ التقرير</button>${SA||DL?'<button class="btn ghost" id="rdl">تنزيل التقرير</button>':''}${SA?'<button class="btn ghost" id="rprint">طباعة / حفظ PDF</button>':''}<a class="btn ghost" href="#assess">رجوع إلى التقييم</a></div>
+<p id="rmsg" class="noprint" style="font-weight:600;color:var(--dev)"></p>`}
+const N_='منصة تقييم سلامة المرضى في الرعاية الأولية';
+function reportText(){const {L,s,un}=reportData(),o=S.org;const L2=[`تقرير المؤسسة — ${N_}`,`تاريخ التقرير: ${dmy2(today())}`,...ORGF.map(([k,l])=>`${l}: ${o[k]||'—'}`),'',`المستوى: ${LV[L]}`,`البنود الحرجة: ${s.c1}%`,`الأساسية: ${s.c2}%`,`التطويرية: ${s.c3}%`,`المتطلبات المنجزة: ${s.ev} من ${s.evt}`,'','حسب المجال:',...DATA.map(d=>`${d.id}. ${d.name}: ${s.dom[d.id]}%`)];
+  if(un.length){L2.push('',`البنود الحرجة غير المتحققة (${un.length}):`);un.forEach(x=>L2.push(`- ${x.code} ${x.text}`))}
+  if(S.h.length){L2.push('','سجل التقييمات:');S.h.forEach(x=>L2.push(`- ${dmy2(x.at)} ${x.label||''}: المستوى ${x.L||'—'} | حرجة ${x.c1}% | أساسية ${x.c2}% | تطويرية ${x.c3}%`))}
+  return L2.join('\n')}
+function vGov(){return `<h2>حوكمة المنصة ونطاق تطبيقها</h2>
+<section class="std frame"><header><b>1. الحوكمة والإشراف</b></header><table class="kv"><tbody>
+<tr><th>الجهة المشرفة</th><td>قيد الاعتماد من الجهات المختصة</td></tr>
+<tr><th>الإعداد والتنسيق</th><td>شيخة الراسبي — نقطة ارتكاز الجودة، مركز الوافي الصحي</td></tr>
+<tr><th>المرجع</th><td>دليل تقييم سلامة المرضى في الرعاية الأولية، منظمة الصحة العالمية – المكتب الإقليمي لشرق المتوسط، 2022 (ترجمة عربية غير رسمية)</td></tr>
+<tr><th>الإصدار الحالي</th><td>${VER} — ${VDATE}</td></tr>
+<tr><th>آلية التحديث</th><td>يُراجع المحتوى كل 6 أشهر، أو عند صدور تحديث للدليل أو تعليمات جديدة. لا يُنشر أي تعديل إلا بعد اعتماده من الجهة المشرفة، ويُسجَّل في سجل الإصدارات. تُنشر التحديثات على الرابط نفسه دون أن تُفقد تعبئة المستخدمين.</td></tr>
+<tr><th>الملاحظات والمقترحات</th><td>تُرفع إلى مُعِدّة المنصة عبر الجهة المشرفة.</td></tr></tbody></table></section>
+<section class="std frame"><header><b>2. نطاق التطبيق والصلاحيات</b></header><div style="padding:12px 16px">
+<p style="margin-top:0"><b>المستخدمون المستهدفون:</b> نقاط ارتكاز الجودة ولجان سلامة المرضى في مؤسسات الرعاية الصحية الأولية.</p>
+<div class="scroll"><table><thead><tr><th>الدور</th><th>الصلاحيات</th></tr></thead><tbody>
+<tr><td><b>مستخدم المؤسسة</b></td><td>إدخال بيانات المؤسسة، تقييم البنود، وضع علامات إنجاز الأدلة، إضافة روابط ملفات الأدلة، حفظ التقييمات في السجل، إصدار تقرير المؤسسة، النسخ الاحتياطي. لا يستطيع تعديل محتوى المنصة.</td></tr>
+<tr><td><b>مسؤول المنصة</b></td><td>تحديث المحتوى ونشر الإصدارات المعتمدة، والدعم الفني للمستخدمين.</td></tr>
+<tr><td><b>الجهة المشرفة</b></td><td>اعتماد التحديثات، استلام تقارير المؤسسات، متابعة النتائج وقياس الأثر.</td></tr></tbody></table></div>
+<p><b>آلية إدخال البيانات ومتابعتها:</b></p>
+<ol class="steps"><li>تُدخل المؤسسة بياناتها في صفحة <a href="#assess">التقييم الذاتي</a>.</li><li>تقيّم البنود وتضع علامات إنجاز الأدلة، وتبدأ بالبنود الحرجة.</li><li>تحفظ أول تقييم في السجل بوصف «خط الأساس».</li><li>ترسل <a href="#report">تقرير المؤسسة</a> إلى الجهة المشرفة كل ربع سنة.</li><li>تعيد التقييم وتحفظه في السجل، فيظهر مقدار التحسن مقارنة بخط الأساس.</li></ol>
+<p class="fine">كل مؤسسة تعبّئ بشكل منفصل، ولا ترى تعبئة غيرها. تُحفظ التعبئة في جهاز المستخدم، وتنتقل إلى جهاز آخر عبر <a href="#backup">النسخة الاحتياطية</a>.</p></div></section>
+<section class="std frame"><header><b>3. التطبيق وقياس الأثر</b></header><div style="padding:12px 16px">
+<p style="margin-top:0">تقترح المنصة تطبيقًا تجريبيًا في عدد محدود من المؤسسات قبل التعميم، مع المؤشرات التالية:</p>
+<ul><li>نسبة البنود الحرجة المتحققة عند خط الأساس وبعد 3 و6 أشهر.</li><li>نسبة الالتزام بالبنود الأساسية والتطويرية، والمستوى المحقق.</li><li>نسبة متطلبات الأدلة المنجزة (ومنها تعريف الموظفين بالسياسات وتقارير التدقيق).</li><li>عدد المؤسسات المستخدمة وانتظام إرسال التقارير.</li><li>رضا المستخدمين عن المنصة وملاحظاتهم.</li></ul>
+<p class="fine">تظهر هذه المؤشرات في <a href="#assess">سجل التقييمات</a> وفي <a href="#report">تقرير المؤسسة</a>.</p></div></section>
+<section class="std frame"><header><b>4. سجل الإصدارات</b></header><div class="scroll"><table><thead><tr><th>الإصدار</th><th>التاريخ</th><th>التغييرات</th></tr></thead><tbody>
+<tr><td>1.1</td><td>24 ديسمبر 2026</td><td>إضافة الحوكمة ونطاق التطبيق والصلاحيات، وبيان الخصوصية والأمان، وبيانات المؤسسة وتقريرها، وسجل التقييمات لقياس الأثر.</td></tr>
+<tr><td>1.0</td><td>19 ديسمبر 2026</td><td>الإصدار الأول: المعايير والتقييم الذاتي وعلامات إنجاز الأدلة والأدوات والنسخة الاحتياطية.</td></tr></tbody></table></div></section>
+<p><a href="#privacy">الخصوصية والأمان ←</a></p>`}
+function vPrivacy(){return `<h2>الخصوصية والأمان</h2>
+<p class="note">${SA?'هذا البيان يصف المنصة المنشورة على هذا الرابط.':'هذه نسخة المعاينة على Claude. النسخة المعتمدة للمؤسسات هي المنشورة على الرابط الرسمي.'}</p>
+<section class="std frame"><header><b>البيانات</b></header><ul class="plist">
+<li><b>لا تجمع المنصة أي بيانات مرضى</b> ولا تطلبها في أي خانة.</li>
+<li><b>لا يوجد تسجيل دخول</b> ولا حسابات مستخدمين ولا كلمات مرور.</li>
+<li><b>لا تُرسل التعبئة إلى أي خادم.</b> التقييمات وعلامات الإنجاز وبيانات المؤسسة تُحفظ في متصفح جهاز المستخدم فقط (التخزين المحلي للمتصفح)، ولا يطّلع عليها أحد غيره.</li>
+<li><b>الملفات لا تُرفع إلى المنصة.</b> تُحفظ ملفات الأدلة في أنظمة المؤسسة، ويُضاف رابطها فقط.</li>
+<li>تخرج البيانات من الجهاز فقط عندما ينسخ المستخدم التقرير أو النسخة الاحتياطية ويرسلهما بنفسه.</li></ul></section>
+<section class="std frame"><header><b>الجانب الفني</b></header><ul class="plist">
+<li>المنصة ملف واحد ثابت (HTML وCSS وJavaScript)، بلا خادم تطبيقات ولا قاعدة بيانات.</li>
+<li>${SA?'مستضافة على GitHub Pages ويُفتح الاتصال بها عبر HTTPS المشفّر.':'مستضافة للمعاينة على Claude.'}</li>
+<li>المورد الخارجي الوحيد خط الكتابة من Google Fonts، ولا تُستخدم أدوات تتبّع أو إعلانات أو ملفات تعريف ارتباط.</li>
+<li>يمكن نقل الملف كما هو إلى خوادم الوزارة إذا رأت دائرة تقنية المعلومات ذلك، دون تغيير في طريقة عمله.</li></ul></section>
+<section class="std frame"><header><b>تعليمات للمستخدمين</b></header><ul class="plist">
+<li>يُمنع إدخال أسماء المرضى أو أرقامهم أو أي بيانات تعريفية في خانات المنصة أو في روابط الملفات.</li>
+<li>يجب أن تكون روابط ملفات الأدلة على منصات معتمدة لدى المؤسسة، وبصلاحيات وصول مناسبة.</li>
+<li>يُنصح باستخدام جهاز العمل، وحفظ نسخة احتياطية بانتظام.</li></ul></section>
+<section class="std frame"><header><b>مسح البيانات من هذا الجهاز</b></header><div style="padding:12px 16px"><p style="margin-top:0">يمسح كل التعبئة المحفوظة في هذا المتصفح: التقييمات، والعلامات، والروابط، وبيانات المؤسسة، والسجل. يُفضَّل حفظ <a href="#backup">نسخة احتياطية</a> قبل المسح.</p>
+<button class="btn" id="wipe" style="background:var(--crit);border-color:var(--crit)">مسح بياناتي من هذا الجهاز</button>
+<div class="confirm" id="wcf"><span>سيُمسح كل شيء من هذا الجهاز ولا يمكن التراجع. متابعة؟</span><button class="btn" id="wyes" style="background:var(--crit);border-color:var(--crit)">نعم، امسح</button><button class="btn ghost" id="wno">إلغاء</button></div>
+<p id="wmsg" style="font-weight:600;color:var(--dev)"></p></div></section>`}
 let tab=0;
 function vTools(){
   const T=['نبذة عن المنشأة','الوثائق المطلوبة','أدلة الملاحظة','أسئلة المقابلات','جدول الزيارة','نموذج التقرير'];
@@ -779,13 +874,13 @@ function route(){
   let n=h;
   if(isHome)homeDomains();
   else if(h.startsWith('dom-')){V.innerHTML=vDomain(h.slice(4).toUpperCase());n='standards'}
-  else V.innerHTML=({standards:vStandards,assess:vAssess,tools:vTools,saved:vSaved,about:vAbout,glossary:vGloss,quiz:vQuiz,backup:vBackup,guide:vHow}[h]||vStandards)();
+  else V.innerHTML=({standards:vStandards,assess:vAssess,tools:vTools,saved:vSaved,about:vAbout,glossary:vGloss,quiz:vQuiz,backup:vBackup,guide:vHow,report:vReport,governance:vGov,privacy:vPrivacy}[h]||vStandards)();
   document.querySelectorAll('[data-n]').forEach(a=>a.classList.toggle('on',a.dataset.n===n));
 }
 function refresh(keep){const y=scrollY,g=document.querySelector('.gwrap'),gx=g?g.scrollLeft:null;route();if(keep)scrollTo(0,y);centerG(gx)}
 function centerG(gx){const g=document.querySelector('.gwrap');if(!g)return;if(gx!=null){g.scrollLeft=gx;return}const n=g.querySelector('thead th.now');if(n){const gr=g.getBoundingClientRect(),nr=n.getBoundingClientRect(),w=g.querySelector('thead .gname').getBoundingClientRect().width;g.scrollLeft+=(nr.left+nr.width/2)-(gr.left+(gr.width-w)/2)}}
 addEventListener('hashchange',()=>{route();scrollTo(0,0);centerG(null)});
-document.addEventListener('input',e=>{if(e.target.id==='q')search(e.target.value)});
+document.addEventListener('input',e=>{if(e.target.id==='q')search(e.target.value);if(e.target.dataset&&e.target.dataset.org){S.org[e.target.dataset.org]=e.target.value.slice(0,150);save()}});
 document.addEventListener('change',async e=>{if(e.target.id!=='bin'||!e.target.files[0])return;const f=e.target.files[0];if(f.size>2e6){bmsg('الملف كبير جدًا وليس ملف نسخة.',1);return}const p=parseBackup(await f.text());if(!p){bmsg('هذا الملف ليس نسخة احتياطية صالحة.',1);return}PEND=p;const cf=document.getElementById('bcf');cf.classList.add('show');cf.querySelector('span').textContent=`ستُستبدل تعبئتك الحالية بنسخة ${p.at} (${Object.keys(p.r).length} تقييمًا). متابعة؟`});
 document.addEventListener('click',async e=>{
   const t=e.target.closest('button');if(!t)return;
@@ -807,7 +902,15 @@ document.addEventListener('click',async e=>{
   if(t.id==='brest'){const p=parseBackup(document.getElementById('bcode').value);if(!p){bmsg('الرمز غير صحيح أو ناقص.',1);return}PEND=p;document.getElementById('bcf').classList.add('show');document.querySelector('#bcf span').textContent=`ستُستبدل تعبئتك الحالية بنسخة ${p.at} (${Object.keys(p.r).length} تقييمًا). متابعة؟`;return}
   if(t.id==='bfile'){const i=document.getElementById('bin');i.value='';i.click();return}
   if(t.id==='bno'){PEND=null;document.getElementById('bcf').classList.remove('show');return}
-  if(t.id==='byes'&&PEND){const old=new Set([...Object.keys(S.r),...Object.keys(S.d),...Object.keys(S.l)]);S.r=PEND.r;S.d=PEND.d;S.b=PEND.b;S.l=PEND.l||{};PEND=null;save();new Set([...old,...Object.keys(S.r),...Object.keys(S.d),...Object.keys(S.l)]).forEach(put);refresh(true);bmsg('تم استرجاع النسخة.');return}
+  if(t.id==='byes'&&PEND){const old=new Set([...Object.keys(S.r),...Object.keys(S.d),...Object.keys(S.l)]);S.r=PEND.r;S.d=PEND.d;S.b=PEND.b;S.l=PEND.l||{};S.org=PEND.org||{};S.h=PEND.h||[];PEND=null;save();new Set([...old,...Object.keys(S.r),...Object.keys(S.d),...Object.keys(S.l)]).forEach(put);refresh(true);bmsg('تم استرجاع النسخة.');return}
+  if(t.id==='hsave'){const lab=(document.getElementById('hlab').value||'').trim().slice(0,80);S.h.push(Object.assign({at:today(),label:lab||'تقييم'},snap()));save();refresh(true);return}
+  if(t.dataset.hdel){S.h.splice(+t.dataset.hdel,1);save();refresh(true);return}
+  if(t.id==='rcopy'){const m=document.getElementById('rmsg');try{await navigator.clipboard.writeText(reportText());m.textContent='نُسخ التقرير. يمكن لصقه في رسالة أو بريد.'}catch(err){m.textContent='تعذّر النسخ في هذا العرض.'}return}
+  if(t.id==='rdl'){const m=document.getElementById('rmsg');const fn=`patient-safety-report-${today()}.txt`;try{if(DL){await DL.save({filename:fn,data:reportText()})}else{const u=URL.createObjectURL(new Blob(['\ufeff'+reportText()],{type:'text/plain;charset=utf-8'}));const k=document.createElement('a');k.href=u;k.download=fn;document.body.appendChild(k);k.click();k.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}m.textContent='حُفظ ملف التقرير.'}catch(err){m.textContent='لم يُحفظ الملف. يمكن نسخ التقرير بدلًا منه.'}return}
+  if(t.id==='rprint'){try{window.print()}catch(err){}return}
+  if(t.id==='wipe'){document.getElementById('wcf').classList.add('show');return}
+  if(t.id==='wno'){document.getElementById('wcf').classList.remove('show');return}
+  if(t.id==='wyes'){S.r={};S.d={};S.l={};S.b=[];S.org={};S.h=[];save();refresh(true);const m=document.getElementById('wmsg');if(m)m.textContent='مُسحت بياناتك من هذا الجهاز.';return}
   if(t.dataset.tab){tab=+t.dataset.tab;route();centerG(null);return}
   if(t.dataset.q){QA[t.dataset.q]=+t.dataset.a;refresh(true);return}
   if(t.id==='qreset'){QA={};refresh();scrollTo(0,0);return}
